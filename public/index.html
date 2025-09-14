@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لوحة تحكم SmartCare</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; }
+    .card { margin-bottom: 20px; }
+    .btn-primary { background-color: #2563eb; border: none; }
+  </style>
+</head>
+<body>
+
+<div class="container mt-5">
+  <h1 class="text-center mb-4">SmartCare CRM</h1>
+
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h5>مرحبًا أحمد (مالك)</h5>
+    <a href="#" class="btn btn-danger">تسجيل الخروج</a>
+  </div>
+
+  <h4>جميع التذاكر</h4>
+
+  <div class="row">
+    <div class="col-md-6 col-lg-4 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h6 class="card-title">شكوى</h6>
+          <p class="card-text">عندي مشكلة في الطلب رقم 123</p>
+          <small class="text-muted">من: +966500000000</small>
+          <br>
+          <span class="badge bg-warning">جديد</span>
+
+          <form action="#" method="POST" style="margin-top: 10px;">
+            <select name="status" class="form-select mb-2" required>
+              <option value="">اختر الحالة</option>
+              <option value="pending">قيد المعالجة</option>
+              <option value="resolved">محلولة</option>
+            </select>
+            <button type="submit" class="btn btn-success btn-sm">تعيين</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h6 class="card-title">استفسار</h6>
+          <p class="card-text">كم سعر المنتج؟</p>
+          <small class="text-muted">من: +966500000001</small>
+          <br>
+          <span class="badge bg-warning">جديد</span>
+
+          <form action="#" method="POST" style="margin-top: 10px;">
+            <select name="status" class="form-select mb-2" required>
+              <option value="">اختر الحالة</option>
+              <option value="pending">قيد المعالجة</option>
+              <option value="resolved">محلولة</option>
+            </select>
+            <button type="submit" class="btn btn-success btn-sm">تعيين</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <h5>عدد العملاء: 5</h5>
+  <ul>
+    <li>أحمد - +966500000000</li>
+    <li>سارة - +966500000001</li>
+    <li>علي - +966500000002</li>
+    <li>نور - +966500000003</li>
+    <li>فهد - +966500000004</li>
+  </ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

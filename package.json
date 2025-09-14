@@ -1,0 +1,23 @@
+{
+  "name": "smartcare-crm",
+  "version": "1.0.0",
+  "description": "نظام إدارة دعم عملاء عبر الواتساب — مشروع إنساني",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "firebase-admin": "^12.7.0"
+  },
+  "keywords": [
+    "crm",
+    "whatsapp",
+    "support",
+    "humanitarian"
+  ],
+  "author": "[اسمك]",
+  "license": "MIT"
+}
